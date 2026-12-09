@@ -6,4 +6,5 @@
 *.exe
 build/
 a.out
+*.dSYM/
 .vscode/
