@@ -19,8 +19,6 @@ bool compare_exchange_strong(atomic<int>& a, int& expected, int desired){
 
 }
 
-
-
 void deposit(int a ) {
 
     while(true){
